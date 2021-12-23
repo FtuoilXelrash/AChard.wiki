@@ -1,1 +1,1 @@
-Welcome to the AChard wiki!
+Welcome to the AChard GitHub Wiki!
